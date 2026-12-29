@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="../Calculator.test/Calculator.test.csproj" Id="85fa1050-f93e-42fa-8c54-d8420b9519a8" />
+  <Project Path="../Calculator.Tests/Calculator.Tests.csproj" Id="ad4149ad-bc77-48f1-971b-94a7e51ce9f9" />
   <Project Path="../CalculatorBackend.Core/Calculator.Core.csproj" />
   <Project Path="Calculator.App.csproj" />
   <Properties Name="SolutionProperties">
