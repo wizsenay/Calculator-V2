@@ -1,0 +1,16 @@
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\bin\Debug\net10.0\Calculator.Core.exe
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\bin\Debug\net10.0\Calculator.Core.deps.json
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\bin\Debug\net10.0\Calculator.Core.runtimeconfig.json
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\bin\Debug\net10.0\Calculator.Core.dll
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\bin\Debug\net10.0\Calculator.Core.pdb
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.AssemblyInfoInputs.cache
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.AssemblyInfo.cs
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.sourcelink.json
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.dll
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\refint\Calculator.Core.dll
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.pdb
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculator.Core.genruntimeconfig.cache
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\ref\Calculator.Core.dll
+C:\Users\user\Documents\DotNet\CalculatorV2\CalculatorBackend.Core\obj\Debug\net10.0\Calculat.0C550616.Up2Date
