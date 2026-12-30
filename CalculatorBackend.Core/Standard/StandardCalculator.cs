@@ -61,5 +61,10 @@ namespace Calculator.Core.Standard
         {
             return firstNumber / 100.0;
         }
+
+        public double ChangeSign(double number)
+        {
+            return -number;
+        }
     }
 }

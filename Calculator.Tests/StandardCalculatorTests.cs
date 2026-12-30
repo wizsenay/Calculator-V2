@@ -186,4 +186,34 @@ public class StandardCalculatorTests
         Assert.AreEqual(0.5, result, 0.000001);
     }
 
+    [TestMethod]
+    public void Change_posetive_to_negativeNumber()
+    {
+        StandardCalculator calculator = new StandardCalculator();
+        
+        double result = calculator.ChangeSign(50);
+
+        Assert.AreEqual(-50, result);
+    }
+
+    [TestMethod]
+    public void Change_begative_to_posetiveNumber()
+    {
+        StandardCalculator calculator = new StandardCalculator();
+
+        double result = calculator.ChangeSign(-50);
+
+        Assert.AreEqual(50, result);
+    }
+
+    [TestMethod]
+    public void Change_zero_to_zero()
+    {
+        StandardCalculator calculator = new StandardCalculator();
+
+        double result = calculator.ChangeSign(0);
+
+        Assert.AreEqual(0, result);
+    }
+
 }
